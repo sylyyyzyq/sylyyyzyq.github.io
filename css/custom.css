@@ -1,8 +1,8 @@
 .custom-post-bg #post {
-   background: transparent !import;
-   box-shadow: none !import;
+   background: transparent !important;
+   box-shadow: none !important;
 }
-universe {
+#universe {
     display: block;
     position: fixed;
     margin: 0;
