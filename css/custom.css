@@ -2,7 +2,7 @@
    background: transparent !import;
    box-shadow: none !import;
 }
-#universe {
+universe {
     display: block;
     position: fixed;
     margin: 0;
