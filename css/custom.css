@@ -16,3 +16,11 @@
     pointer-events: none;
     z-index: -1;
 }
+#recent-posts > .recent-post-item,
+#aside-content .card-widget {
+  background: rgba(255, 255, 255, 0.75) !important;
+}
+[data-theme='dark'] #recent-posts > .recent-post-item,
+[data-theme='dark'] .card-widget {
+  background: rgba(0, 0, 0.6) !important;
+}
