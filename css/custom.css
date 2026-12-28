@@ -16,11 +16,78 @@
     pointer-events: none;
     z-index: -1;
 }
-#recent-posts > .recent-post-item,
-#aside-content .card-widget {
-  background: rgba(255, 255, 255, 0.75) !important;
+
+/* =========================================
+   全局毛玻璃效果（白天模式）
+========================================= */
+:root {
+  --card-bg: rgba(255, 255, 255, 0.7) !important; 
 }
+
+#recent-posts > .recent-post-item,
+#aside-content .card-widget,
+.layout > div:first-child:not(.recent-posts),
+.layout > #post {
+  background: rgba(255, 255, 255, 0.7) !important; 
+  backdrop-filter: blur(8px) !important; 
+  -webkit-backdrop-filter: blur(8px) !important; 
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+  color: #000000 !important; 
+  /* text-shadow: 0 0 8px rgba(255, 255, 255, 1), 0 0 4px rgba(255, 255, 255, 1) !important; */
+  font-weight: 600 !important; 
+}
+
+/* =========================================
+   全局毛玻璃效果（黑夜模式）
+========================================= */
+/* 1. 核心破解：强行覆盖黑夜模式底层的卡片背景变量 */
+[data-theme='dark'] {
+  --card-bg: rgba(0, 0, 0, 0.4) !important;
+}
+
+/* 2. 给黑夜模式的所有卡片应用毛玻璃 */
 [data-theme='dark'] #recent-posts > .recent-post-item,
-[data-theme='dark'] .card-widget {
-  background: rgba(0, 0, 0.6) !important;
+[data-theme='dark'] #aside-content .card-widget,
+[data-theme='dark'] .layout > div:first-child:not(.recent-posts),
+[data-theme='dark'] .layout > #post {
+  background: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+  color: #e0e0e0 !important; /* 黑夜模式用浅灰白字，保护眼睛 */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;
+}
+[data-theme="light"] #universe {
+  opacity: 1 !important;
+  display: block !important;
+}
+#universe {
+  z-index: 9999 !important;
+  pointer-events: none;
+}
+#page-header {
+  z-index: 9998 !important;
+}
+/* 首页卡片内所有文字，统一强制深色 */
+#recent-posts .recent-post-info * {
+  color: #1a1a1a !important;
+}
+
+/* 标题单独再加重一点 */
+#recent-posts .recent-post-info .article-title {
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+/* =========================================
+   黑夜模式：强制恢复浅色文字（必须放在最后）
+========================================= */
+[data-theme='dark'] #recent-posts .recent-post-info * {
+  color: #dcdcdc !important;
+}
+
+[data-theme='dark'] #recent-posts .recent-post-info .article-title {
+  color: #ffffff !important;
+  font-weight: 600 !important;
 }
