@@ -91,3 +91,13 @@
   color: #ffffff !important;
   font-weight: 600 !important;
 }
+/* 强制顶部大图区域背景透明，透出全局背景 */
+#page-header {
+  background: transparent !important;
+}
+
+/* 如果顶部还有额外的遮罩层，一并干掉 */
+#page-header::before,
+#page-header::after {
+  display: none !important;
+}
