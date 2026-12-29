@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search> 
+  
+  
+    
+    <entry>
+      <title>博客创建过程</title>
+      <link href="/2026/12/29/%E5%8D%9A%E5%AE%A2%E5%88%9B%E5%BB%BA%E8%BF%87%E7%A8%8B/"/>
+      <url>/2026/12/29/%E5%8D%9A%E5%AE%A2%E5%88%9B%E5%BB%BA%E8%BF%87%E7%A8%8B/</url>
+      
+        <content type="html"><![CDATA[<p>作为一个新手，搭建一个美观，完整性并有的博客对我来说无疑是一个挑战。首先就要下载好GitHub，gitbush等，其次还要创建仓库，完成网络部署，就这些事情，我也花了数个小时，在途中，总是遇到报错问题，如：使用npm安装hexo遇到报错，将仓库地址更改为国内的之后才好；在配置列表时，只有外壳，没有内容，后面才补上；在做流星雨特效时创建文档却将文档创成文件，被硬控十来分钟。幸好，最终都解决了。在这个过程中，我也学会了很多，如何搭建博客，创建博客文章，用命令行预览博客并进行部署。最终，我成功创建了这个博客。对于它，我还是很满足的，毕竟耗费了我这么多时间。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 博客创建 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 第一次考核 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>进移动组的第一个考核任务</title>
+      <link href="/2026/12/26/%E8%BF%9B%E7%A7%BB%E5%8A%A8%E7%BB%84%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9/"/>
+      <url>/2026/12/26/%E8%BF%9B%E7%A7%BB%E5%8A%A8%E7%BB%84%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9/</url>
+      
+        <content type="html"><![CDATA[<p>这是我进移动组的第一个考核任务：创建个人博客,到了现在，我也成功搭建了一个博客，但是太过单调，我决定将它优化，加点特效，一些别的功能，希望一切顺利。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 博客创建 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 第一次考核 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+  
+  
+</search>
