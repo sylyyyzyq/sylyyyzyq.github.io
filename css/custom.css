@@ -101,3 +101,6 @@
 #page-header::after {
   display: none !important;
 }
+.search-mask {
+  pointer-events: none !important;
+}
